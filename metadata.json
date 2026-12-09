@@ -1,0 +1,6 @@
+{
+  "name": "دار ليان | متجر ملابس نسائية",
+  "description": "متجر إلكتروني عصري للأزياء النسائية الراقية بتصاميم أنيقة وأقمشة فاخرة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
